@@ -1,4 +1,4 @@
-# Gauss Elimination Solver | حل جاوس
+# Gauss Elimination Solver | 
 
 An interactive web tool that solves systems of linear equations using Gauss Elimination (row reduction), with a full step-by-step breakdown of the process and a graph of the equations. Built with an Arabic (RTL) interface.
 
